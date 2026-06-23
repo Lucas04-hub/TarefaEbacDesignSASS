@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agência Criativa Web</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Cabeçalho com logo e navegação -->
+    <header class="header">
+        <div class="header__logo">
+            <img src="LogoPincel.png" alt="Logo da Agência Criativa Web" class="header__logo-img">
+            <span class="header__brand">Agência Criativa Web</span>
+        </div>
+        <nav class="header__nav">
+            <ul class="header__nav-list">
+                <li class="header__nav-item"><a href="#home" class="header__nav-link">Home</a></li>
+                <li class="header__nav-item"><a href="#sobre-nos" class="header__nav-link">Sobre Nós</a></li>
+                <li class="header__nav-item"><a href="#servicos" class="header__nav-link">Serviços</a></li>
+                <li class="header__nav-item"><a href="#depoimentos" class="header__nav-link">Depoimentos</a></li>
+                <li class="header__nav-item"><a href="#contato" class="header__nav-link">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Seções principais -->
+    <main>
+        <section class="main-section main-section--home" id="home">
+            <h1 class="main-section__title">Bem-vindo à Agência Criativa Web</h1>
+            <p class="main-section__description">Seu diferencial digital começa aqui!</p>
+            <!-- Imagem/banner aqui se quiser -->
+        </section>
+
+        <section class="main-section main-section--about" id="sobre-nos">
+            <h2 class="main-section__title">Sobre Nós</h2>
+            <p class="main-section__description">Breve descrição da agência e de seus valores.</p>
+        </section>
+
+        <section class="main-section main-section--services" id="servicos">
+            <h2 class="main-section__title">Serviços</h2>
+            <ul class="main-section__list">
+                <li class="main-section__item">Design Gráfico</li>
+                <li class="main-section__item">Desenvolvimento Web</li>
+                <li class="main-section__item">Branding</li>
+                <!-- Outros serviços -->
+            </ul>
+        </section>
+
+        <section class="main-section main-section--contact" id="contato">
+            <h2 class="main-section__title">Contato</h2>
+            <p class="main-section__description">Preencha o formulário para falar com a nossa equipe.</p>
+            <form class="main-section__form">
+                <input type="text" class="main-section__input" placeholder="Seu nome" required>
+                <input type="email" class="main-section__input" placeholder="Seu e-mail" required>
+                <textarea class="main-section__textarea" placeholder="Sua mensagem" required></textarea>
+                <button type="submit" class="main-section__button">Enviar</button>
+            </form>
+        </section>
+    </main>
+</body>
+</html>

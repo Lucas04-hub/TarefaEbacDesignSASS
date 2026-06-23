@@ -1,0 +1,37 @@
+.header {
+  background-color: $cor-primaria;
+  color: #fff;
+  padding: $espacamento-padrao;
+
+  &__logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    &-img {
+      height: 40px;
+      vertical-align: middle;
+    }
+  }
+  &__brand {
+    font-size: 1.3rem;
+    font-weight: bold;
+  }
+  &__nav-list {
+    list-style: none;
+    display: flex;
+    gap: 24px;
+    margin-top: 10px;
+    padding-left: 0;
+  }
+  &__nav-link {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color .2s;
+
+    &:hover {
+      color: $cor-secundaria;
+    }
+  }
+}
